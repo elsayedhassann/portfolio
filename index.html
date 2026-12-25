@@ -1,264 +1,166 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Elsayed Hassan | Portfolio</title>
-
-  <!-- Favicon -->
-  <link rel="icon" href="images/icon.png" type="image/png" />
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="portfolio.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elsayed Hassan | Network and Security</title>
+  <meta name="description" content="Elsayed Hassan, IT graduate (Network Department) seeking entry-level network engineering, NOC, network security and SOC L1 roles.">
+  <link rel="icon" href="images/icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="portfolio.css">
 </head>
-
 <body>
-  <!-- 🔹 Navigation -->
   <header class="nav">
-    <nav>
-      <a href="index.html" class="logo">Elsayed <span>Hassan</span></a>
+    <nav class="wrap">
+      <a href="index.html" class="logo">Elsayed Hassan</a>
       <ul>
-        <li><a href="index.html#About">About me</a></li>
+        <li><a href="index.html#projects">Network project</a></li>
+        <li><a href="index.html#labs">Labs</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#web">Web projects</a></li>
         <li><a href="index.html#Education">Education</a></li>
-        <li><a href="index.html#projects">Projects</a></li>
         <li><a href="index.html#Contact">Contact</a></li>
       </ul>
     </nav>
   </header>
-
-  <!-- 🔹 Hero Section -->
-  <div id="About" class="container">
-    <div class="img-box">
-      <img  src="images/elsayed.png" alt="Elsayed Hassan" class="Mine" />
+  <main>
+    <div class="hero" id="About">
+      <div class="wrap">
+        <div>
+          <h1>Elsayed Hassan</h1>
+          <p class="role">Junior Network Engineer, Network Security and SOC L1</p>
+          <p>Information Technology graduate (Network Department) with a foundation in the CCNA, CCNP Routing and Switching and CCNA Security curricula, applied in Cisco Packet Tracer labs, Windows Server and Microsoft 365 administration, and SIEM fundamentals.</p>
+          <p>I am looking for an entry-level role in network engineering, a NOC, network security or SOC Level 1.</p>
+          <div class="actions">
+            <a class="btn primary" href="ElsayedHassan_CV.pdf" target="_blank">View my CV</a>
+            <a class="btn" href="mailto:elsayedhassan315@gmail.com">Email me</a>
+            <a class="btn" href="https://www.linkedin.com/in/elsayed-hassan-3a726925a/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="https://github.com/elsayedhassann" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <img src="images/elsayed.png" alt="Elsayed Hassan">
+      </div>
     </div>
 
-    <div class="word">
-      <span>Hi, I'm</span>
-      <h2><strong class="titlefirst">elsayed</strong> Hassan</h2>
-      <p class="text">
-        I am a passionate and detail-oriented <strong>Web Developer </strong>with solid
-        experience in building dynamic and user-friendly web applications.
-      <p> My expertise lies in <strong>PHP (Laravel framework)</strong> for backend development and
-        HTML, CSS, JavaScript, and Bootstrap for responsive and modern
-        frontend design.</p>
-      <p> I focus on writing clean, scalable, and
-        well-documented code to deliver high-quality solutions that meet
-        client expectations. With a strong background in both front-end and
-        back-end development, I am capable of handling full-cycle web projects
-        — from concept to deployment.</p>
-      <strong>What I Offer</strong>: Custom web application
-      development with Laravel Responsive website design using HTML, CSS,
-      Bootstrap, and JavaScript API integration and backend optimization Bug
-      fixing, troubleshooting, and performance enhancement Clear
-      communication and commitment to deadlines I am dedicated to ensuring
-      client satisfaction and building long-term professional relationships.
-      Let’s work together to bring your ideas to life.
-      </p>
-      <hr />
-      <div class="skills">
-        <h3>skill & interest:</h3>
-        <ul>
-          <li>Wep development</li>
-          <li>PHP</li>
-          <li>Laravel</li>
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-          <li>Bootstrap</li>
-          <li>DataBase</li>
-          <li>SQL</li>
-          <li>My Sql</li>
-          <li>Python</li>
+    <section id="projects">
+      <div class="wrap">
+        <h2>Graduation project: a network for four college labs</h2>
+        <div class="flag">
+          <div>
+            <p>A secure, centrally managed network infrastructure for college computer laboratories, designed for 132 devices across 4 labs, with 88 devices deployed.</p>
+            <dl class="facts">
+              <div><dt>Switching and routing</dt><dd>Cisco Catalyst 3650 and 2960, VLAN segmentation, inter-VLAN routing with SVIs, VTP, DHCP</dd></div>
+              <div><dt>Security</dt><dd>Port Security, DHCP Snooping, Group Policy</dd></div>
+              <div><dt>Server services</dt><dd>Windows Server, Active Directory, DNS, file and print sharing</dd></div>
+              <div><dt>Troubleshooting</dt><dd>ICMP firewall issues, cabling faults, DHCP and VLAN problems</dd></div>
+            </dl>
+          </div>
+          <figure class="topology"><svg viewBox="0 0 440 300" role="img" aria-label="Simplified topology: a Windows Server and core switching connected to four computer labs"><g stroke="#ffb000" stroke-width="2" fill="none"><path d="M220 62V112"/><path d="M220 156V188H55V218"/><path d="M220 156V188H165V218"/><path d="M220 156V188H275V218"/><path d="M220 156V188H385V218"/></g><g fill="#183a58" stroke="#6f93b3"><rect x="110" y="14" width="220" height="48" rx="6"/><rect x="110" y="112" width="220" height="44" rx="6"/><rect x="7" y="218" width="96" height="62" rx="6"/><rect x="117" y="218" width="96" height="62" rx="6"/><rect x="227" y="218" width="96" height="62" rx="6"/><rect x="337" y="218" width="96" height="62" rx="6"/></g><g fill="#eaf1f7" text-anchor="middle" font-size="14"><text x="220" y="35" font-weight="600">Windows Server</text><text x="220" y="53" font-size="12">Active Directory, DNS, GPO</text><text x="220" y="139" font-weight="600">Catalyst switching, VLANs</text><text x="55" y="245" font-weight="600">Lab 1</text><text x="55" y="265" font-size="12">up to 33 PCs</text><text x="165" y="245" font-weight="600">Lab 2</text><text x="165" y="265" font-size="12">up to 33 PCs</text><text x="275" y="245" font-weight="600">Lab 3</text><text x="275" y="265" font-size="12">up to 33 PCs</text><text x="385" y="245" font-weight="600">Lab 4</text><text x="385" y="265" font-size="12">up to 33 PCs</text></g></svg><figcaption>Simplified view of the design</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="labs">
+      <div class="wrap">
+        <h2>Security and systems labs</h2>
+      <ul class="rows">
+        <li><h3>Splunk SIEM investigations</h3><p>Analyzed logs with SPL, investigated security alerts and identified potential threats.</p></li>
+        <li><h3>Microsoft 365 administration</h3><p>Managed Entra ID, Intune, Exchange Online, SharePoint and Teams in a dedicated tenant.</p></li>
+        <li><h3>Web application security</h3><p>Hands-on labs using Burp Suite.</p></li>
+      </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>Technical skills</h2>
+      <ul class="rows">
+        <li><h3>Networking</h3><p>CCNA and CCNP concepts, routing and switching, TCP/IP, VLAN segmentation, inter-VLAN routing</p></li>
+        <li><h3>Network security</h3><p>Firewalls, FortiGate, access control lists, VoIP with Cisco CME, incident response and threat intelligence</p></li>
+        <li><h3>Systems administration</h3><p>Windows Server, Active Directory, Group Policy, Microsoft 365</p></li>
+        <li><h3>Security operations</h3><p>Splunk SIEM, Burp Suite, web application security, log analysis and threat detection</p></li>
+        <li><h3>Scripting and platforms</h3><p>Linux, Python, PowerShell, PHP, Laravel</p></li>
+      </ul>
+      </div>
+    </section>
+
+    <section id="other">
+      <div class="wrap">
+        <h2>Data, IoT and automation</h2>
+      <ul class="rows">
+        <li><h3>Credit card fraud detection</h3><p>Machine learning model using Logistic Regression and Random Forest.</p></li>
+        <li><h3>Big data e-commerce analytics</h3><p>Customer behavior analysis with Apache Spark and RFM segmentation.</p></li>
+        <li><h3>IoT healthcare monitoring</h3><p>Monitors vital signs and visualizes patient data in real time.</p></li>
+        <li><h3>Drone-based building measurement</h3><p>Drone and desktop application that capture building images and estimate dimensions.</p></li>
+        <li><h3>Embedded systems training kit</h3><p>Arduino projects: smoke detection, RFID access control and temperature control.</p></li>
+        <li><h3>AI Shopify automation</h3><p>Python automation of translation and SEO for over 20,000 products.</p></li>
+      </ul>
+      </div>
+    </section>
+
+    <section id="web">
+      <div class="wrap">
+        <h2>Web projects</h2>
+        <div class="grid">
+          <article class="project">
+            <img src="images/hdcop.jpg" alt="HDCOP Engineering screenshot" loading="lazy">
+            <div><h3>HDCOP Engineering</h3><p>Company website in Laravel, PHP and MySQL, with a secure admin login for managing customer comments.</p><a href="https://hdcop-eng.com/" target="_blank" rel="noopener" aria-label="Visit website: HDCOP Engineering">Visit website</a></div>
+          </article>
+          <article class="project">
+            <img src="images/gen_4.png" alt="Native-GenZ screenshot" loading="lazy">
+            <div><h3>Native-GenZ</h3><p>Job search and recruitment platform with user roles, profiles, search, dark mode and an admin panel.</p><a href="genz.html" aria-label="See screenshots: Native-GenZ">See screenshots</a></div>
+          </article>
+          <article class="project">
+            <img src="images/stark.jpg" alt="Stark Blog screenshot" loading="lazy">
+            <div><h3>Stark Blog</h3><p>PHP blog with registration, login and an admin dashboard for posts, users and comments.</p><a href="stark.html" aria-label="See screenshots: Stark Blog">See screenshots</a></div>
+          </article>
+          <article class="project">
+            <img src="images/figma.png" alt="Figma to website screenshot" loading="lazy">
+            <div><h3>Figma to website</h3><p>A Figma design rebuilt as a responsive site in HTML, CSS and JavaScript.</p><a href="https://elsayedhassann.github.io/figma_design/" target="_blank" rel="noopener" aria-label="Open demo: Figma to website">Open demo</a></div>
+          </article>
+          <article class="project">
+            <img src="images/dash.png" alt="Admin dashboard screenshot" loading="lazy">
+            <div><h3>Admin dashboard</h3><p>Admin panel interface with statistic cards, data tables and responsive layout.</p><a href="https://elsayedhassann.github.io/dashboard/" target="_blank" rel="noopener" aria-label="Open demo: Admin dashboard">Open demo</a></div>
+          </article>
+          <article class="project">
+            <img src="images/nike.png" alt="Product showcase screenshot" loading="lazy">
+            <div><h3>Product showcase</h3><p>Product catalog page for browsing items and their details.</p><a href="https://elsayedhassann.github.io/show_product/" target="_blank" rel="noopener" aria-label="Open demo: Product showcase">Open demo</a></div>
+          </article>
+          <article class="project">
+            <img src="images/cr7.jpg" alt="CR7 screenshot" loading="lazy">
+            <div><h3>CR7</h3><p>Responsive frontend site built with HTML and CSS.</p><a href="https://elsayedhassann.github.io/cr7/" target="_blank" rel="noopener" aria-label="Open demo: CR7">Open demo</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="Education">
+      <div class="wrap edu">
+        <div>
+          <h2>Education</h2>
+          <h3>Bachelor of Information Technology, Network Department</h3>
+          <p>Faculty of Industrial and Energy Technology, Borg Al-Arab Technological University<br>2022 to 2026. Graduation grade: Excellent.</p>
+          <p>Coursework included CCNA 1 to 4, network security, network administration, network programming, operating systems, Linux, distributed systems, databases, data structures, embedded systems, IoT and web development.</p>
+          <p>Languages: Arabic (native), English (professional working proficiency).</p>
+        </div>
+        <img src="images/batu.png" alt="Borg Al-Arab Technological University" loading="lazy">
+      </div>
+    </section>
+
+    <section id="Contact">
+      <div class="wrap">
+        <h2>Get in touch</h2>
+        <p>I am open to entry-level network and security roles.</p>
+        <ul class="contact">
+          <li><a href="mailto:elsayedhassan315@gmail.com">elsayedhassan315@gmail.com</a></li>
+          <li><a href="https://wa.link/9qp7rr" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://www.linkedin.com/in/elsayed-hassan-3a726925a/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/elsayedhassann" target="_blank" rel="noopener">GitHub</a></li>
         </ul>
       </div>
-    </div>
-    <div id="Education" class="container">
-
-
-      <div class="word">
-        <span>Education</span>
-        <h2><strong class="titlefirst">Industry and power college </strong>2022 : 2026</h2>
-        <p>
-          fourth year student at IT Department( Network ) | 2022-present <strong>Borg Al-Arab University,</strong> Borg
-          Al-Arab
-          City.
-        <p><strong>Cumulative Grade:</strong> Excellent
-        </p>
-        <p><strong>Relevant Coursework:</strong></p>
-        <table class="course-table">
-          <tr>
-            <td>IT Principles</td>
-            <td>Programming Languages</td>
-            <td>Microsoft Office</td>
-          </tr>
-          <tr>
-            <td>Database</td>
-            <td>Web Development</td>
-            <td>Data Structure</td>
-          </tr>
-          <tr>
-            <td>Operating System</td>
-            <td>Linux System</td>
-            <td>Distribution System</td>
-          </tr>
-          <tr>
-            <td>CCNA (1-2-3-4)</td>
-            <td>Network Security</td>
-            <td>Embedded System</td>
-          </tr>
-          <tr>
-            <td>IOT</td>
-            <td>Network Administration</td>
-            <td>Network Programming</td>
-          </tr>
-        </table>
-
-        </p>
-
-        </p>
-
-      </div>
-      <div class="img-box">
-        <img  src="images/batu.png" alt="Elsayed Hassan" class="Mine" />
-      </div>
-    </div>
-    <div id="projects" class="container">
-      <div class="word">
-        <h2><strong class="titlefirst">Projects</strong></h2>
-        <span>click on the card to view</span>
-      </div>
-      <div class="card-container">
-        <div class="card">
-          <a href="https://hdcop-eng.com/">
-            <h2>HDCOP for engineering</h2>
-          </a>
-          <p>The HDCOP Engineering website was fully developed to represent the company’s identity and showcase its
-            engineering services in water and wastewater infrastructure.
-            was developed using HTML, CSS, JavaScript, PHP, and Laravel, featuring a fully responsive design that works
-            smoothly on all devices.
-            Its goal is to showcase the company’s engineering services and projects clearly and professionally.
-            It also includes a secure admin login system that allows only authorized admins to manage and display
-            customer comments.</p>
-          <a href="https://hdcop-eng.com/"><img  src="images/hdcop.jpg" alt=""></a>
-        </div>
-        <div class="card">
-          <a href="genz.html">
-            <h2>GenZ</h2>
-          </a>
-          <p>Native-GenZ is a responsive full-stack web platform designed for job searching and recruitment.
-            Each user has a personal profile and a defined role — such as job seeker, recruiter, or admin.
-            The site also includes dark mode, search functionality, and a secure admin panel for managing users and
-            comments..</p>
-          <a href="genz.html"><img  src="images/gen_4.png" alt=""></a>
-        </div>
-        <div class="card">
-          <a href="stark.html">
-            <h2>Stark Blog</h2>
-          </a>
-          <p>Stark Blog is a PHP-based full-stack blogging platform with user authentication (register, login, logout),
-            a secure admin dashboard, and a front-end UI. The admin page gives exclusive control over posts, users, and
-            comments — only admins can manage content..</p>
-          <a href="stark.html"><img  src="images/stark.jpg" alt=""></a>
-        </div>
-        <div class="card">
-          <a href="https://elsayedhassann.github.io/figma_design/">
-            <h2>Figma Design</h2>
-          </a>
-          <p>This project is a full front-end implementation of a design created in Figma, rebuilt as a real, responsive
-            website using HTML, CSS, and JavaScript.
-            The focus was on pixel-perfect design accuracy, smooth layout responsiveness across all devices, and
-            maintaining consistent visual identity from the original Figma prototype.
-
-            It highlights my skill in transforming design mockups into live, interactive websites — a service I
-            currently offer for clients who want to bring their Figma or Adobe XD designs to life with clean, modern
-            code.</p>
-          <a href="https://elsayedhassann.github.io/figma_design/"><img  src="images/figma.png" alt=""></a>
-        </div>
-        <div class="card">
-          <a href="https://elsayedhassann.github.io/dashboard/">
-            <h2>Dashboard</h2>
-          </a>
-          <p>The Dashboard project is a front-end admin panel built from scratch using HTML, CSS, and JavaScript,
-            structured to present data tables, statistic cards, navigation menus, and responsive layout elements. The
-            repository organizes components like sidebars, header metrics, and content tables in a clean modular format.
-
-            This template can be extended into fully functional admin interfaces by integrating it with backend logic
-            (e.g. Laravel, Node.js, etc.). It showcases capability in UI design for internal tools and dashboards,
-            making it suitable for clients or businesses needing custom admin panels.</p>
-          <a href="https://elsayedhassann.github.io/dashboard/"><img  src="images/dash.png" alt=""></a>
-        </div>
-        <div class="card">
-          <a href="https://elsayedhassann.github.io/show_product/">
-            <h2>Product Showcase</h2>
-          </a>
-          <p>
-            This project demonstrates a product display page where visitors can browse products, see details, and
-            interact with the UI.
-            The repository includes product listing logic, images, and layout structure to present each product
-            attractively.
-            It serves as proof that I can build product catalog pages (e-commerce style) with responsive design, clean
-            UI, and functionality adaptible to real projects.</p>
-          <a href="https://elsayedhassann.github.io/show_product/"><img  src="images/nike.png" alt=""></a>
-        </div>
-
-        <div class="card">
-          <a href="https://elsayedhassann.github.io/cr7/">
-            <h2>CR7</h2>
-          </a>
-          <p>CR7 is a frontend web project developed with HTML and CSS aimed at presenting content in a
-            visually appealing, responsive format. The repository contains layout files, asset images, and style
-            definitions to deliver a smooth user interface that adapts across devices.
-            This project demonstrates my proficiency in converting design concepts into working pages, with attention to
-            detail in spacing, typography, and responsive behavior. It can serve as a foundation for more complex
-            projects — such as dynamic content integration, backend connectivity, or media-rich displays</p>
-          <a href="https://elsayedhassann.github.io/cr7/"><img  src="images/cr7.jpg" alt=""></a>
-        </div>
-      </div>
-    </div>
-    <div class="container" id="Contact">
-<h2><strong class="titlefirst">Get in touch</strong></h2>
-      <h1></h1>
-      <hr />
-      <div class="icons">
-        <div class="discover"><a href="https://github.com/elsayedhassann" target="_blank"><img  src="images/github.png"
-              alt="github" /></a>
-          <p>github</p>
-        </div>
-        <div class="discover"><a href="https://www.linkedin.com/in/elsayed-hassan-3a726925a/" target="_blank"><img
-               src="images/linkedin.png" alt="linkedin" /></a>
-          <p>linkedin</p>
-        </div>
-        <div class="discover"><a href="https://www.facebook.com/profile.php?id=100004844506511&mibextid=ZbWKwL"
-            target="_blank"><img  src="images/face.png" alt="Facebook" /></a>
-          <p>Facebook</p>
-        </div>
-        <div class="discover"><a href="https://www.instagram.com/elsayed_hassann?igsh=NGZsbWdtNGFwM3Ru"
-            target="_blank"><img  src="images/insta.png" alt="Instagram" /></a>
-          <p>Instagram</p>
-        </div>
-        <div class="discover"><a href="https://wa.link/9qp7rr" target="_blank"><img  src="images/whats.png"
-              alt="WhatsApp" /></a>
-          <p>WhatsApp</p>
-        </div>
-        <div class="discover"><a href="https://x.com/Elsayed53261690?t=a9I-tMGhgdaOvBQhG7jsOw&s=09" target="_blank"><img
-               src="images/twit.png" alt="Twitter" /></a>
-          <p>Twitter</p>
-        </div>
-        <div class="discover"><a href="https://mail.google.com/mail/u/0/#inbox" target="_blank"><img  src="images/gmail.png"
-              alt="Email" /></a>
-          <p>Email</p>
-        </div>
-        <div class="discover"><a href="Elsayed Hassan CV.pdf" target="_blank"><img  src="images/cv.png" alt="cv" /></a>
-          <p href="" target="_blank">CV</p>
-        </div>
-      </div>
-      <hr />
-    </div>
-  </div>
-
-
-
+    </section>
+  </main>
+  <footer>Elsayed Hassan, Alexandria, Egypt</footer>
 </body>
-
 </html>

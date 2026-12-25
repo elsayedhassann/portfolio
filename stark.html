@@ -1,89 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stark</title>
-    <!-- Favicon -->
-    <link rel="icon" href="icon.png" type="image/png" />
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="portfolio.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stark Blog | Elsayed Hassan</title>
+  <meta name="description" content="Stark Blog project by Elsayed Hassan">
+  <link rel="icon" href="images/icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="portfolio.css">
 </head>
-
 <body>
-    <!-- 🔹 Navigation -->
-    <header class="nav">
-        <nav>
-            <a href="index.html" class="logo">Elsayed <span>Hassan</span></a>
-            <ul>
-           <li><a href="index.html#About">About me</a></li>
+  <header class="nav">
+    <nav class="wrap">
+      <a href="index.html" class="logo">Elsayed Hassan</a>
+      <ul>
+        <li><a href="index.html#projects">Network project</a></li>
+        <li><a href="index.html#labs">Labs</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#web">Web projects</a></li>
         <li><a href="index.html#Education">Education</a></li>
-        <li><a href="index.html#projects">Projects</a></li>
         <li><a href="index.html#Contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-    <div class="container">
-        <div class="word">
-            <h2><strong class="titlefirst">Stark </strong>Overview</h2>
-            <p>
-                Stark Blog is a native blog application implemented primarily in PHP (with supporting JavaScript and
-                CSS). The repository contains the public entry (index.php), user registration/login/logout handlers
-                (register.php, handle_register.php, handle_login.php, handle_logout.php), server-side classes and
-                configuration (classes.php, config.php), a SQL database dump (blog.sql) and an ER diagram (EER.png),
-                plus frontend assets in assets / frontend. Together these files provide a complete structure for user
-                authentication, data storage, and a front-end UI ready to be styled or extended.
-
-                <p><strong>Key notes & deployment hints:</strong></p>
-
-                <p>The project includes a ready DB schema (blog.sql) and an ER diagram to understand relations — import the
-                SQL into MySQL/MariaDB and update config.php with DB credentials before running.</p>
-
-                <p>Authentication flows are handled server-side via the handle_*.php scripts — these are the core for
-                registering users and managing sessions.</p>
-
-                <p>classes.php suggests an organized backend structure (OOP/helpers) which makes extending features (posts,
-                admin tools, comments moderation) straightforward.</p>
-            </p>
-            <hr />
-            <h2>Link to discover on github</h2>
-            <a href="https://github.com/elsayedhassann/stark_blog" class="discover">Stark</a>
-            <hr />
-
-        </div>
-        <div class="img-box">
-            <img  src="images/stark.jpg" alt="logo" class="Mine" />
-        </div>
+      </ul>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="page-head">
+      <h1>Stark Blog</h1>
+      <p>A blog application written mainly in PHP, with JavaScript and CSS. It covers registration, login, logout and an admin dashboard for posts, users and comments. The repository includes the database schema (blog.sql) and an ER diagram: import the SQL into MySQL or MariaDB and set the credentials in config.php to run it.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/elsayedhassann/stark_blog" target="_blank" rel="noopener">View code on GitHub</a>
+        <a class="btn" href="index.html#web">Back to projects</a>
+      </div>
     </div>
-    <div class="container">
-        <h2>Sign Page</h2>
-        <div class="sideph">
-            <img class="sidephoto"  src="images/stark_1.png" alt="">
-            <img class="sidephoto"  src="images/stark_2.png" alt="">
-        </div>
-    </div>
-    <div class="container">
-        <h2>Home Page</h2>
-        <div class="sideph">
-            <img class="sidephoto"  src="images/stark_3.png" alt="">
-            <img class="sidephoto"  src="images/stark_4.png" alt="">
-        </div>
-        <img class="sidephoto"  src="images/stark_5.png" alt="">
-    </div>
-    <div class="container">
-        <h2>Profile Page</h2>
-        <div class="sideph">
-            <img class="sidephoto"  src="images/stark_6.png" alt="">
-            <img class="sidephoto"  src="images/stark_7.png" alt="">
-        </div>
-    </div>
-    <h2>Dashboard Page</h2>
-    <div class="sideph">
-        <img class="sidephoto"  src="images/stark_8.png" alt="">
-    </div>
-
+    <section>
+      <h2>Sign-in pages</h2>
+      <div class="shots">
+        <img src="images/stark_1.png" alt="Stark Blog: sign-in pages" loading="lazy">
+        <img src="images/stark_2.png" alt="Stark Blog: sign-in pages" loading="lazy">
+      </div>
+    </section>
+    <section>
+      <h2>Home page</h2>
+      <div class="shots">
+        <img src="images/stark_3.png" alt="Stark Blog: home page" loading="lazy">
+        <img src="images/stark_4.png" alt="Stark Blog: home page" loading="lazy">
+        <img src="images/stark_5.png" alt="Stark Blog: home page" loading="lazy">
+      </div>
+    </section>
+    <section>
+      <h2>Profile page</h2>
+      <div class="shots">
+        <img src="images/stark_6.png" alt="Stark Blog: profile page" loading="lazy">
+        <img src="images/stark_7.png" alt="Stark Blog: profile page" loading="lazy">
+      </div>
+    </section>
+    <section>
+      <h2>Dashboard</h2>
+      <div class="shots">
+        <img src="images/stark_8.png" alt="Stark Blog: dashboard" loading="lazy">
+      </div>
+    </section>
+  </main>
+  <footer>Elsayed Hassan, Alexandria, Egypt</footer>
 </body>
-
 </html>
